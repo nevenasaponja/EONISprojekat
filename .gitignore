@@ -1,0 +1,17 @@
+# Visual Studio / .NET
+.vs/
+**/.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Frontend (React)
+node_modules/
+**/node_modules/
+.env
+.env.*
+shop/.env
+shop/.env.*
